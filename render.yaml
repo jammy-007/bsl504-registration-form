@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: bsl504-registration-form
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
